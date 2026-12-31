@@ -78,7 +78,12 @@ ul{list-style:none}
 .fc-a{top:96px;left:-2px;transform:rotate(-2deg)}
 .fc-b{bottom:110px;right:-6px;transform:rotate(2deg)}
 
-/* ---------- phone frames (real phone ratio 393×852) ---------- */
+/* ---------- poster cards (store posters 9:16, 1080×1920) ---------- */
+.poster{border-radius:22px;overflow:hidden;background:#eef0ff;box-shadow:0 36px 70px -30px rgba(15,23,42,.45),0 0 0 1px rgba(15,23,42,.06);z-index:2}
+.poster img{width:100%;height:auto;display:block;aspect-ratio:9/16;object-fit:cover}
+.hero-poster{width:300px;position:relative;transform:rotate(-1.5deg)}
+
+/* ---------- phone frames (real phone ratio 393×852) ---------- */ */
 .phone{position:relative;background:#0f172a;border-radius:46px;padding:10px;box-shadow:0 36px 70px -28px rgba(15,23,42,.45),0 0 0 1.5px #1e293b;z-index:2}
 .phone img{width:100%;height:auto;display:block;border-radius:37px;aspect-ratio:393/852;object-fit:cover;object-position:top;background:#fff}
 .phone.bare{padding:0;border-radius:20px;box-shadow:0 24px 50px -24px rgba(15,23,42,.35),0 0 0 1px var(--line);background:#fff}
@@ -128,8 +133,9 @@ h2{font-size:clamp(24px,3vw,36px);font-weight:800;line-height:1.5;letter-spacing
 .shots{display:flex;gap:22px;overflow-x:auto;padding:12px 6px 26px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#cbd5e1 transparent}
 .shots::-webkit-scrollbar{height:7px}
 .shots::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:99px}
-.shot{flex:none;width:228px;scroll-snap-align:center;text-align:center}
-.shot .phone{width:228px}
+.shot{flex:none;width:236px;scroll-snap-align:center;text-align:center}
+.shot .phone{width:236px}
+.shot .poster{border-radius:20px}
 .shot figcaption{margin-top:14px;font-size:13.5px;font-weight:700;color:#334155}
 .shot figcaption small{display:block;font-weight:500;color:#64748b;font-size:12px;margin-top:2px}
 .gallery-hint{text-align:center;color:#64748b;font-size:13px;margin-top:4px}
@@ -225,6 +231,8 @@ h2{font-size:clamp(24px,3vw,36px);font-weight:800;line-height:1.5;letter-spacing
   .fc-a{left:-2px;top:28px}
   .fc-b{right:-2px;bottom:30px}
   .hero-phone{width:232px}
+  .hero-poster{width:250px}
+  .float-card{display:none}
   .float-card{padding:10px 12px;gap:8px;border-radius:14px}
   .float-card .ic{width:32px;height:32px;border-radius:9px}
   .float-card b{font-size:13px}
