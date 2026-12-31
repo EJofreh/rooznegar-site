@@ -83,6 +83,11 @@ ul{list-style:none}
 .poster img{width:100%;height:auto;display:block;aspect-ratio:9/16;object-fit:cover}
 .hero-poster{width:300px;position:relative;transform:rotate(-1.5deg)}
 
+/* ---------- banners ---------- */
+.banners-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.banner-card{border-radius:18px;overflow:hidden;background:#eef0ff;box-shadow:0 24px 50px -30px rgba(15,23,42,.35),0 0 0 1px rgba(15,23,42,.06)}
+.banner-card img{width:100%;height:auto;display:block;aspect-ratio:1024/500;object-fit:cover}
+
 /* ---------- phone frames (real phone ratio 393×852) ---------- */ */
 .phone{position:relative;background:#0f172a;border-radius:46px;padding:10px;box-shadow:0 36px 70px -28px rgba(15,23,42,.45),0 0 0 1.5px #1e293b;z-index:2}
 .phone img{width:100%;height:auto;display:block;border-radius:37px;aspect-ratio:393/852;object-fit:cover;object-position:top;background:#fff}
@@ -223,7 +228,7 @@ h2{font-size:clamp(24px,3vw,36px);font-weight:800;line-height:1.5;letter-spacing
 @media (max-width:680px){
   .section{padding:60px 0}
   .hero{padding:44px 0 64px}
-  .features-grid,.steps-grid,.dl-grid{grid-template-columns:1fr}
+  .features-grid,.steps-grid,.dl-grid,.banners-grid{grid-template-columns:1fr}
   .dl-card{padding:32px 22px 28px;border-radius:22px}
   .header-inner{height:60px;gap:12px}
   .brand{font-size:18px}
